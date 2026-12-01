@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temperature and White-Nose Syndrome | Tanner M. Barnes</title>
+<meta name="description" content="How hibernaculum temperature shaped declines and persistence of little brown bats after white-nose syndrome in Michigan's Upper Peninsula (Conservation Biology, 2026).">
+<meta property="og:title" content="Temperature and White-Nose Syndrome | Tanner M. Barnes">
+<meta property="og:description" content="How hibernaculum temperature shaped declines and persistence of little brown bats after white-nose syndrome in Michigan's Upper Peninsula (Conservation Biology, 2026).">
+<meta property="og:image" content="assets/images/bat-hibernating.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="shell nav">
+    <a class="brand" href="index.html"><strong>Tanner M. Barnes</strong></a>
+    <a class="torpor-btn" href="https://torpor-mission-control.pages.dev/" target="_blank" rel="noopener"><span class="torpor-dot" aria-hidden="true"></span>TORPOR Mission Control</a>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">&#9776; Menu</button>
+    <nav class="links" aria-label="Main">
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <a href="resources.html">Resources</a>
+        <a href="about.html">About</a>
+        <a href="mailto:tmbarnes@mtu.edu">Contact</a>
+        <a class="torpor-menu" href="https://torpor-mission-control.pages.dev/" target="_blank" rel="noopener">TORPOR Mission Control</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="shell">
+    <p class="eyebrow"><a href="research.html">Research</a> &middot; 01 &middot; Chapter 1</p>
+    <h1>Temperature and white-nose syndrome</h1>
+    <p class="lede">Across Michigan's Upper Peninsula, cooler hibernacula buffered little brown bats (<em>Myotis lucifugus</em>) from some of the impacts of white-nose syndrome. Bats shifted toward cooler sites, cooler sites declined less severely, and sites with milder declines are now recovering faster.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://doi.org/10.1111/cobi.70236">Read the paper &#8599;</a>
+      <a class="btn" href="https://github.com/tannermbarnes/chapter1_data">Data &amp; code &#8599;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="stats">
+      <div><strong>350</strong><span>winter surveys</span></div>
+      <div><strong>48</strong><span>hibernacula</span></div>
+      <div><strong>32</strong><span>years of monitoring</span></div>
+      <div><strong>90%</strong><span>regional decline by 2020</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="split">
+      <img src="assets/images/bat-hibernating.jpg" alt="A hibernating little brown bat on a mine wall">
+      <div class="prose">
+        <p class="eyebrow">Background</p>
+        <h2>Why temperature matters</h2>
+        <p>White-nose syndrome is caused by the fungus <em>Pseudogymnoascus destructans</em> (Pd), which grows on hibernating bats and disrupts torpor, forcing repeated arousals that deplete fat reserves. Pd growth depends on temperature: in culture it begins slowly near 1 &deg;C and peaks between about 12 and 16 &deg;C, so a bat hibernating in a colder roost should carry a slower-growing infection.</p>
+        <p>Before the disease arrived, little brown bats in the Upper Peninsula hibernated mainly in a few large, warm (6&ndash;10 &deg;C), thermally stable mines. Pd was first detected in the region in winter 2013&ndash;14, and by 2020 counts across monitored hibernacula had fallen by about 90%, from 138,068 to 13,988 bats (Kurta and Smith 2020). We asked whether hibernaculum temperature shaped where bats went, how severely each population crashed, and which populations are now recovering.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Approach</p>
+    <h2>Methods</h2>
+    <p>Counts came from a long-term monitoring program run by Eastern Michigan University and the Michigan Department of Natural Resources, which has surveyed abandoned copper and iron mines since 1980 and consistently since 1996. We analyzed 350 surveys from 48 hibernacula spanning the years before and after Pd arrived, focusing on the 13 regionally significant sites that together held 87.6% of the regional population before the disease.</p>
+    <p>Each site was characterized by its mean winter temperature. Crash severity was defined as one minus the ratio of the lowest post-disease count to the mean pre-disease count, so that 0 indicates no decline and 1 indicates complete loss. Recovery was measured as the slope of each site's population trajectory after the crash. All models were Bayesian regressions fitted in R with <code>brms</code>.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Results</p>
+    <h2>Four hypotheses</h2>
+    <ol class="findings">
+      <li><strong>Bats redistributed toward cooler hibernacula.</strong> Historically warm sites that once held most bats lost their share of the regional population, and mean winter temperature was the strongest predictor of that shift (&minus;0.023 per &deg;C; 95% CI &minus;0.042 to &minus;0.003).</li>
+      <li><strong>Cooler hibernacula crashed less severely.</strong> Every regionally significant site declined, by 39 to 100%, but crash severity increased with mean winter temperature (0.382 on the logit scale; 95% CI 0.067 to 0.674).</li>
+      <li><strong>Milder crashes led to faster recovery.</strong> Populations are growing on average since the crash (trajectory slope 0.16; 95% CI 0.06 to 0.26), and growth was slower at sites that crashed more severely (&minus;0.15 per unit of crash severity; 95% CI &minus;0.27 to &minus;0.03).</li>
+      <li><strong>Temperature and current growth.</strong> Colder sites tended toward faster current growth, but this relationship was uncertain (&minus;0.013 per &deg;C; 95% CI &minus;0.027 to 0.0006).</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Implications</p>
+    <h2>What it means for management</h2>
+    <p>Temperature emerged as a key modulator of white-nose syndrome severity and of little brown bat persistence. Regions dominated by warm hibernacula (above about 7 &deg;C) with little thermal diversity may face a greater risk of severe declines, and cool hibernacula deserve priority for protection because they are acting as refuges for recovering populations.</p>
+    <p>The results also motivate microclimate manipulation as a management option. The <a href="research.html#cooling">Mead Adit cooling experiment</a> tests this directly by lowering the temperature of part of a warm mine, and the findings inform a manager's guide to cooling a hibernaculum.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Publication</p>
+    <h2>Citation</h2>
+    <p class="cite"><strong>Barnes, T. M.</strong>, J. D. Wolfe, A. Kurta, S. M. Smith, and J. E. DePue. 2026. Relationship of temperature with declines and persistence of <em>Myotis lucifugus</em> after white-nose syndrome. <em>Conservation Biology</em> 40(4): e70236. <a href="https://doi.org/10.1111/cobi.70236">doi:10.1111/cobi.70236</a></p>
+    <div class="meta">
+      <p><strong>Collaborators:</strong> Jared D. Wolfe (Michigan Tech), Allen Kurta (Eastern Michigan University), Steven M. Smith (S.M. Smith Co.), John E. DePue (Michigan DNR)</p>
+      <p><strong>Funding:</strong> U.S. Fish and Wildlife Service (NFWF Project 76138)</p>
+    </div>
+    <div class="actions"><a class="btn" href="research.html">&larr; All research</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="shell">
+    <div>
+      <strong>Tanner M. Barnes</strong>
+      PhD Candidate, Wolfe Lab<br>
+      College of Forest Resources and Environmental Science<br>
+      Michigan Technological University<br>
+      Houghton, Michigan
+    </div>
+    <div>
+      <div class="h">Contact</div>
+      <ul>
+        <li><a href="mailto:tmbarnes@mtu.edu">tmbarnes@mtu.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/tanner-barnes-a58628162/">LinkedIn</a></li>
+        <li><a href="https://github.com/tannermbarnes">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="h">Affiliations</div>
+      <ul>
+        <li><a href="https://wolfelab.science/">Wolfe Lab</a></li>
+        <li><a href="https://www.mtu.edu/forest/">Michigan Tech CFRES</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

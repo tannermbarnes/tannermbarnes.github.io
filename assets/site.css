@@ -223,3 +223,15 @@ footer .h { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem;
   .torpor-btn { display: none; }
   .links .torpor-menu { display: block; }
 }
+
+/* ---------- project pages ---------- */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.stats > div { border-top: 2px solid var(--foreground, #111); padding-top: 12px; }
+.stats strong { display: block; font-size: 2.2rem; line-height: 1.1; }
+.stats span { color: var(--muted-foreground); font-size: .92rem; }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+.prose.narrow { max-width: 760px; }
+.prose p, .findings li { line-height: 1.65; }
+.findings { padding-left: 1.2em; display: grid; gap: 14px; }
+.cite { padding-left: 14px; border-left: 3px solid var(--accent, #c9a227); }
+.page-head .eyebrow a { color: inherit; }
