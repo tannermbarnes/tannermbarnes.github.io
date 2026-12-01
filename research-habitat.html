@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roost Microclimate and Habitat Selection | Tanner M. Barnes</title>
+<meta name="description" content="How little brown and big brown bats select thermal habitat among and within hibernacula in Michigan's Upper Peninsula.">
+<meta property="og:title" content="Roost Microclimate and Habitat Selection | Tanner M. Barnes">
+<meta property="og:description" content="How little brown and big brown bats select thermal habitat among and within hibernacula in Michigan's Upper Peninsula.">
+<meta property="og:image" content="assets/images/mine-rope-survey.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="shell nav">
+    <a class="brand" href="index.html"><strong>Tanner M. Barnes</strong></a>
+    <a class="torpor-btn" href="https://torpor-mission-control.pages.dev/" target="_blank" rel="noopener"><span class="torpor-dot" aria-hidden="true"></span>TORPOR Mission Control</a>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">&#9776; Menu</button>
+    <nav class="links" aria-label="Main">
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <a href="resources.html">Resources</a>
+        <a href="about.html">About</a>
+        <a href="mailto:tmbarnes@mtu.edu">Contact</a>
+        <a class="torpor-menu" href="https://torpor-mission-control.pages.dev/" target="_blank" rel="noopener">TORPOR Mission Control</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="shell">
+    <p class="eyebrow"><a href="research.html">Research</a> &middot; 03 &middot; Chapter 4</p>
+    <h1>Roost microclimate and habitat selection</h1>
+    <p class="lede">Hibernating bats choose among hibernacula that differ in temperature, and among sections within a hibernaculum that differ again. This project measures that choice for little brown bats and big brown bats (<em>Eptesicus fuscus</em>) at two spatial scales, and asks how selection changes as mines cool through the winter.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="split">
+      <img src="assets/images/mine-rope-survey.jpg" alt="Tanner Barnes on rope in a mine passage, wearing protective coveralls and a headlamp">
+      <div class="prose">
+        <p class="eyebrow">Background</p>
+        <h2>Preference depends on what is available</h2>
+        <p>The temperature of a roost governs how much energy a hibernating bat spends and, since the arrival of white-nose syndrome, how fast the fungus Pd grows on it. Whether bats seek a particular temperature is still debated: some studies report a preferred range, whereas others find that bats simply use what a site offers.</p>
+        <p>Part of the disagreement may come from how habitat is sampled. A single survey records where bats are on one day, but the temperatures available inside a mine shift as the winter progresses. By surveying the same mines more than once each winter, we can separate what bats prefer from what they are offered.</p>
+        <p>Comparing little brown bats with big brown bats, a larger and more cold-tolerant species, tests whether the two partition thermal habitat in the mines of Michigan's Upper Peninsula.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Field methods</p>
+    <h2>Surveying a mine section by section</h2>
+    <p>Each hibernaculum is divided into fixed sections, defined by changes in passage structure or temperature and labeled by passage and distance from its start, so that the same sections are surveyed at every visit. For each section we record:</p>
+    <ol class="findings">
+      <li><strong>Size.</strong> Length, width, and height, from which the area of ceiling and upper wall available for roosting is calculated.</li>
+      <li><strong>Rock temperature.</strong> Three infrared readings of the ceiling at the near, middle, and far parts of the section, plus readings of the rock beside each of the largest bat clusters.</li>
+      <li><strong>Air temperature and humidity.</strong> Measured with a handheld probe held near the ceiling and read once it stabilizes.</li>
+      <li><strong>Bats.</strong> Counts of each species.</li>
+    </ol>
+    <p>Continuous temperature and humidity loggers at the main roosts record conditions between visits. The pilot season (winter 2025&ndash;26) covered 13 mines, several of them surveyed more than once. The 2026&ndash;27 season repeats this design and adds warm mines so that the full temperature range is represented.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell prose">
+    <p class="eyebrow">Mapping</p>
+    <h2>A 3D model of Henwood Mine</h2>
+    <div class="mine3d" data-src="assets/models/henwood.bin">Loading the 3D model&hellip;</div>
+    <p class="caption">Henwood Mine from a handheld LiDAR scan (14 November 2025), about 44 m from end to end. Drag to rotate, scroll or pinch to zoom; the yellow marker is the entrance, and colors show height. Coordinates are relative to the entrance.</p>
+    <div class="narrow">
+      <p>Handheld LiDAR scans record the full shape of a mine as a cloud of points. We use them to check the passage dimensions measured with a tape and rangefinder, to estimate the roosting area of each section more accurately, and to map where sections sit relative to the entrance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="shell prose narrow">
+    <p class="eyebrow">Analysis</p>
+    <h2>Two spatial scales</h2>
+    <ol class="findings">
+      <li><strong>Between hibernacula.</strong> Bat density (bats per m&sup2; of roosting area) is modeled against temperature, with site temperature separated into a mean for each mine and the deviation of each section from that mean. This shows whether a species favors warmer or colder mines independently of the sections it uses inside them.</li>
+      <li><strong>Within hibernacula.</strong> On each survey, the bats present are treated as having divided themselves among the sections available that day. Section area defines what is available, temperature defines selection, and an overdispersion term allows for bats clustering together.</li>
+      <li><strong>Preferred temperature.</strong> Curved temperature terms test whether selection peaks at an intermediate temperature rather than rising or falling steadily.</li>
+      <li><strong>Through the winter.</strong> At mines surveyed repeatedly, the temperatures bats use are compared with those available as the mine cools.</li>
+    </ol>
+    <p>Models are fitted in R, with Bayesian versions in <code>brms</code> following the framework of Chapter 1. Results will be posted once the paper is published.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell prose narrow">
+    <p class="eyebrow">People</p>
+    <h2>Team</h2>
+    <div class="meta">
+      <p><strong>With:</strong> Jared D. Wolfe (Michigan Tech), Breanna R. Gusick and John E. DePue (Michigan DNR)</p>
+      <p><strong>Status:</strong> Manuscript in preparation; second field season under way</p>
+    </div>
+    <div class="actions"><a class="btn" href="research.html">&larr; All research</a></div>
+  </div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="assets/mine3d.js"></script>
+</main>
+<footer>
+  <div class="shell">
+    <div>
+      <strong>Tanner M. Barnes</strong>
+      PhD Candidate, Wolfe Lab<br>
+      College of Forest Resources and Environmental Science<br>
+      Michigan Technological University<br>
+      Houghton, Michigan
+    </div>
+    <div>
+      <div class="h">Contact</div>
+      <ul>
+        <li><a href="mailto:tmbarnes@mtu.edu">tmbarnes@mtu.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/tanner-barnes-a58628162/">LinkedIn</a></li>
+        <li><a href="https://github.com/tannermbarnes">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="h">Affiliations</div>
+      <ul>
+        <li><a href="https://wolfelab.science/">Wolfe Lab</a></li>
+        <li><a href="https://www.mtu.edu/forest/">Michigan Tech CFRES</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

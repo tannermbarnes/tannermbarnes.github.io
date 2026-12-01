@@ -235,3 +235,9 @@ footer .h { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem;
 .findings { padding-left: 1.2em; display: grid; gap: 14px; }
 .cite { padding-left: 14px; border-left: 3px solid var(--accent, #c9a227); }
 .page-head .eyebrow a { color: inherit; }
+.prose .figure { width: 100%; border-radius: 10px; background: #fff; margin: 8px 0 6px; }
+.prose .caption { font-size: .88rem; color: var(--muted-foreground); margin-bottom: 28px; }
+.prose .narrow { max-width: 760px; }
+.mine3d { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #0f1a22; color: #cfd6db; display: grid; place-items: center; touch-action: none; }
+.mine3d canvas { display: block; }
+.video { width: 100%; border-radius: 12px; background: #000; }
