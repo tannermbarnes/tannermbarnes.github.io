@@ -7,4 +7,11 @@ document.addEventListener('DOMContentLoaded', function () {
     var open = bar.classList.toggle('open');
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
+  // Close the menu after jumping to a spot on the same page (e.g., Contact)
+  bar.querySelectorAll('.links a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      bar.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
 });
